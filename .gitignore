@@ -7,3 +7,4 @@ riscv-emulator
 /__pycache__
 *.hex
 .vscode
+.pytest_cache/
